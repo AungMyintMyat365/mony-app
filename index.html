@@ -1,4 +1,4 @@
-<!doctype html><html lang="my"><head><meta charset="utf-8"><title>Mony</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Mony</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mony"><meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -20,24 +20,23 @@ nav{display:flex;margin-top:6px}nav button{flex:1;background:none;border:0;paddi
 #t{position:fixed;left:16px;right:16px;bottom:160px;background:#2b2111;color:#fff;border-radius:12px;padding:10px 14px;display:none;justify-content:space-between}#t button{background:none;border:0;color:var(--g)}
 </style></head><body>
 <header id="sum"></header><main id="v"></main>
-<footer><div id="ch"></div><form id="f"><input id="i" type="text" placeholder="ထမင်း 3000" autocomplete="off" autocapitalize="none" enterkeyhint="done"><button aria-label="add">＋</button></form>
-<nav id="n"><button data-tab="t">ယနေ့</button><button data-tab="m">လစဉ်</button><button data-tab="h">မှတ်တမ်း</button><button data-tab="s">⚙️</button></nav></footer>
+<footer><div id="ch"></div><form id="f"><input id="i" type="text" placeholder="lunch 3000" autocomplete="off" autocapitalize="none" enterkeyhint="done"><button aria-label="add">＋</button></form>
+<nav id="n"><button data-tab="t">Today</button><button data-tab="m">Monthly</button><button data-tab="h">History</button><button data-tab="s">⚙️</button></nav></footer>
 <div id="t"></div><input id="file" type="file" accept="application/json" hidden>
 <div id="lk" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:100;align-items:center;justify-content:center;padding:16px">
 <div style="background:var(--c);border:1px solid var(--l);border-radius:16px;padding:20px;max-width:380px;width:100%;text-align:center">
-<h3>🔗 Telegram Bot နဲ့ ချိတ်ဆက်မယ်</h3>
-<p class=e>Telegram မှာ Mony Bot ကို ဖွင့်ပြီး 📱 PWA ချိတ်ဆက် ခလုတ် (ဒါမှမဟုတ် /link) ကို နှိပ်ပါ။ ရလာတဲ့ ကုဒ် ၆ လုံးကို ဒီမှာ ထည့်ပါ။</p>
+<h3 data-i="lkTitle">🔗 Link with Telegram Bot</h3>
+<p class=e data-i="lkText">Open the Mony Bot in Telegram and send /link (or tap the 📱 PWA button). Enter the 6-digit code here.</p>
 <input id="lk-code" type="text" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="123456" style="font-size:28px;letter-spacing:6px;text-align:center;width:100%;padding:12px;border-radius:12px;border:1px solid var(--l);background:transparent;color:inherit">
 <p id="lk-err" style="color:#e5484d;min-height:20px"></p>
-<button id="lk-go" class=btn data-a=lkgo>ချိတ်ဆက်မယ်</button>
-<button class=btn data-a=lkno>မလုပ်တော့ဘူး</button>
+<button id="lk-go" class=btn data-a=lkgo data-i="lkGo">Link</button>
+<button class=btn data-a=lkno data-i="lkNo">Cancel</button>
 </div></div>
 <div id="cf" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:101;align-items:center;justify-content:center;padding:16px">
 <div style="background:var(--c);border:1px solid var(--l);border-radius:16px;padding:20px;max-width:380px;width:100%;text-align:center">
-<h3>☁️ ပထမဆုံး Sync</h3>
-<p class=e>ဒီဖုန်းထဲမှာ စာရင်း <b id="cf-n">0</b> ခု ရှိပါတယ်။ Sync လုပ်ရင် ဒီစာရင်းတွေ Bot ဆီ တင်သွားပါမယ်၊ Bot ထဲက စာရင်းတွေလည်း ဒီဖုန်းထဲ ရောက်လာပါမယ်။ နှစ်နေရာလုံးမှာ ရိုက်ထားတဲ့ စာရင်းတူတွေ နှစ်ခါပေါ်နိုင်ပါတယ်။</p>
-<button class=btn data-a=cfbk>📤 Backup အရင်ထုတ်မယ်</button>
-<button class=btn data-a=cfgo>ဆက်လုပ်မယ်</button>
-<button class=btn data-a=cfno>မလုပ်တော့ဘူး</button>
-</div></div>
-<script src="app.js"></script></body></html>
+<h3 data-i="cfTitle">☁️ First sync</h3>
+<p class=e id="cf-t"></p>
+<button class=btn data-a=cfbk data-i="cfBackup">📤 Back up first</button>
+<button class=btn data-a=cfgo data-i="cfGo">Continue</button>
+<button class=btn data-a=cfno data-i="cfNo">Cancel</button>
+</div></div><script src="app.js"></script></body></html>
